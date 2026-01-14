@@ -12,8 +12,6 @@
 ## 👥 팀원 소개
 
 | [채민기](https://github.com/minggichae ) | [김지안](https://github.com/jian526 ) |
-| :---: | :---: |
-| <img src="https://avatars.githubusercontent.com/u/92305322?v=4" width="200"/> | <img src="https://avatars.githubusercontent.com/u/225927416?v=4" width="200"/> |
 | **PM** | **발표** |
 | 맡은 페이지  | 맡은 페이지  |
 | [유현욱](https://github.com/holyhw) | [김현주](https://github.com/kkhhjjoo) |
