@@ -15,7 +15,6 @@
 | **PM** | **발표** |
 | 맡은 페이지  | 맡은 페이지  |
 | [유현욱](https://github.com/holyhw) | [김현주](https://github.com/kkhhjjoo) |
-| 
 | **PL** | **서기** |
 | 맡은 페이지  | 맡은 페이지 |
 
