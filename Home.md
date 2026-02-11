@@ -46,6 +46,7 @@
 | **배포**         | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)                        
 
 ## 🔄 워크플로우
-![alt](docs/images/워크플로우.png)                                                                              
+                                                                              
+<img width="1014" height="762" alt="워크플로우" src="https://github.com/user-attachments/assets/e6d9274a-a918-4f97-92f0-f1223697d739" />
 
 
