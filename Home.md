@@ -46,8 +46,10 @@
 | **배포**         | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)                        
 
 ## 🔄 워크플로우
-                                                                              
-<img width="1014" height="762" alt="워크플로우" src="https://github.com/user-attachments/assets/e6d9274a-a918-4f97-92f0-f1223697d739" />
+         
+<img width="1013" height="686" alt="워크플로우2" src="https://github.com/user-attachments/assets/4415669b-b186-473b-8832-1345d7a15764" />
+                                                                     
+
 
 ## 📁 프로젝트 폴더 구조
 
