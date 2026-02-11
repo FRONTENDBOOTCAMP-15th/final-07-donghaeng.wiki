@@ -49,4 +49,118 @@
                                                                               
 <img width="1014" height="762" alt="워크플로우" src="https://github.com/user-attachments/assets/e6d9274a-a918-4f97-92f0-f1223697d739" />
 
+## 📁 프로젝트 폴더 구조
+
+```
+src
+├─ app
+│  ├─ (auth)
+│  │  ├─ login
+│  │  │  └─ page.tsx
+│  │  └─ signup
+│  │     └─ page.tsx
+│  │
+│  ├─ (main)
+│  │  ├─ page.tsx
+│  │  └─ components
+│  │     ├─ Hamburger.tsx
+│  │     └─ AiRecommendModal.tsx
+│  │
+│  ├─ (view)
+│  │  ├─ Bookmarks
+│  │  │  └─ page.tsx
+│  │  └─ History
+│  │     └─ page.tsx
+│  │
+│  ├─ components
+│  │  ├─ Filter.tsx
+│  │  ├─ Footer.tsx
+│  │  ├─ Header.tsx
+|  |  ├─ Author.tsx
+|  |  ├─ BookmarkButton.tsx
+|  |  ├─ DefaultLayout.tsx
+|  |  ├─ MeetingCard.tsx
+|  |  └─ MobileSidebar.tsx
+│  │
+│  ├─ meetings
+│  │  ├─ [id]
+│  │  │  ├─ apply
+│  │  │  │  └─ page.tsx
+│  │  │  ├─ edit
+│  │  │  │  └─ page.tsx
+│  │  │  └─ page.tsx
+│  │  ├─ add
+│  │  │  └─ page.tsx
+│  │  └─ page.tsx
+│  │
+│  ├─ map
+│  │  └─ page.tsx
+│  │
+│  ├─ mypage
+│  │  ├─ modify
+│  │  │  └─ page.tsx
+│  │  └─ page.tsx
+│  │
+│  ├─ notifications
+│  │  └─ page.tsx
+│  │
+│  ├─ faq
+│  │  └─ page.tsx
+│  │
+│  ├─ manage
+│  │  └─ page.tsx
+│  │
+│  ├─ layout.tsx
+│  ├─ loading.tsx
+│  ├─ error.tsx
+│  ├─ not-found.tsx
+│  └─ globals.css
+│
+├─ lib
+│  ├─ api
+│  │  ├─ auth.ts
+│  │  ├─ meeting.ts
+│  │  ├─ bookmarks.ts
+│  │  ├─ notification.ts
+|  |  ├─ chat.ts
+|  |  └─ user.ts
+│  │
+│  ├─ hooks
+│  │  ├─ useAuth.ts
+│  │  ├─ useMeeting.ts
+│  │  └─ useBookmark.ts
+│  │
+│  └─ utils
+│     ├─ validators.ts
+│     └─ format.ts
+│
+├─ store
+│  ├─ authStore.ts
+│  ├─ userStore.ts
+│  └─ meetingStore.ts
+│
+├─ types
+│  ├─ auth.ts
+│  ├─ meeting.ts
+│  ├─ user.ts
+│  ├─ notification.ts
+|  ├─ api.ts
+|  ├─ chat.ts
+|  ├─ kakaomap.ts
+|  └─ manage.ts
+│
+├─ styles
+│  └─ globals.css
+│
+├─ utils
+| └─ apiWithAuth.ts
+|
+├─ zustand
+|  ├─ bookmarkStore.ts
+|  ├─ chatStore.ts
+|  ├─ meetingStore.ts
+|  ├─ notificationStore.ts
+|  └─ userStore.ts
+└─
+```
 
