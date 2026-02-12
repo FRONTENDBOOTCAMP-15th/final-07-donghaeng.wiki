@@ -59,116 +59,116 @@
 
 ## 📁 프로젝트 폴더 구조
 
-```
-src
-├─ app
-│  ├─ (auth)
-│  │  ├─ login
-│  │  │  └─ page.tsx
-│  │  └─ signup
-│  │     └─ page.tsx
-│  │
-│  ├─ (main)
-│  │  ├─ page.tsx
-│  │  └─ components
-│  │     ├─ Hamburger.tsx
-│  │     └─ AiRecommendModal.tsx
-│  │
-│  ├─ (view)
-│  │  ├─ Bookmarks
-│  │  │  └─ page.tsx
-│  │  └─ History
-│  │     └─ page.tsx
-│  │
-│  ├─ components
-│  │  ├─ Filter.tsx
-│  │  ├─ Footer.tsx
-│  │  ├─ Header.tsx
-|  |  ├─ Author.tsx
-|  |  ├─ BookmarkButton.tsx
-|  |  ├─ DefaultLayout.tsx
-|  |  ├─ MeetingCard.tsx
-|  |  └─ MobileSidebar.tsx
-│  │
-│  ├─ meetings
-│  │  ├─ [id]
-│  │  │  ├─ apply
-│  │  │  │  └─ page.tsx
-│  │  │  ├─ edit
-│  │  │  │  └─ page.tsx
-│  │  │  └─ page.tsx
-│  │  ├─ add
-│  │  │  └─ page.tsx
-│  │  └─ page.tsx
-│  │
-│  ├─ map
-│  │  └─ page.tsx
-│  │
-│  ├─ mypage
-│  │  ├─ modify
-│  │  │  └─ page.tsx
-│  │  └─ page.tsx
-│  │
-│  ├─ notifications
-│  │  └─ page.tsx
-│  │
-│  ├─ faq
-│  │  └─ page.tsx
-│  │
-│  ├─ manage
-│  │  └─ page.tsx
-│  │
-│  ├─ layout.tsx
-│  ├─ loading.tsx
-│  ├─ error.tsx
-│  ├─ not-found.tsx
-│  └─ globals.css
-│
-├─ lib
-│  ├─ api
-│  │  ├─ auth.ts
-│  │  ├─ meeting.ts
-│  │  ├─ bookmarks.ts
-│  │  ├─ notification.ts
-|  |  ├─ chat.ts
-|  |  └─ user.ts
-│  │
-│  ├─ hooks
-│  │  ├─ useAuth.ts
-│  │  ├─ useMeeting.ts
-│  │  └─ useBookmark.ts
-│  │
-│  └─ utils
-│     ├─ validators.ts
-│     └─ format.ts
-│
-├─ store
-│  ├─ authStore.ts
-│  ├─ userStore.ts
-│  └─ meetingStore.ts
-│
-├─ types
-│  ├─ auth.ts
-│  ├─ meeting.ts
-│  ├─ user.ts
-│  ├─ notification.ts
-|  ├─ api.ts
-|  ├─ chat.ts
-|  ├─ kakaomap.ts
-|  └─ manage.ts
-│
-├─ styles
-│  └─ globals.css
-│
-├─ utils
-| └─ apiWithAuth.ts
-|
-├─ zustand
-|  ├─ bookmarkStore.ts
-|  ├─ chatStore.ts
-|  ├─ meetingStore.ts
-|  ├─ notificationStore.ts
-|  └─ userStore.ts
-└─
-```
 
+```
+final-07-donghaeng/
+├── 📁 actions/                    # Server Actions
+│   ├── ai-recommend.ts            # AI 추천 (OpenAI GPT)
+│   ├── bookmarks.ts               # 북마크 CRUD
+│   ├── chat.ts                    # 채팅 메시지 전송
+│   ├── file.ts                    # 파일 업로드 (Cloudinary)
+│   ├── manage.ts                  # 신청자 승인/거절
+│   ├── meetings.ts                # 모임 CRUD, 지원
+│   ├── notification.ts            # 알림 생성/조회
+│   └── user.ts                    # 로그인, 회원가입, 프로필 수정
+│
+├── 📁 app/                        # Next.js App Router
+│   ├── 📁 (auth)/                 # 인증 그룹
+│   │   ├── 📁 login/              # 로그인
+│   │   └── 📁 signup/             # 회원가입
+│   │
+│   ├── 📁 (main)/                 # 메인 페이지 그룹
+│   │   ├── page.tsx               # 홈 화면
+│   │   ├── AiRecommendModal.tsx   # AI 추천 모달
+│   │   ├── CategorySection.tsx    # 카테고리 섹션
+│   │   └── SearchAiSection.tsx    # 검색 및 AI 섹션
+│   │
+│   ├── 📁 (view)/                 # 뷰 전용 그룹
+│   │   ├── 📁 bookmarks/          # 북마크 페이지
+│   │   └── 📁 history/            # 지원한 모임 조회
+│   │
+│   ├── 📁 chat/                   # 채팅 기능
+│   │   ├── page.tsx               # 채팅 리스트
+│   │   └── 📁 [roomId]/           # 채팅 상세
+│   │
+│   ├── 📁 components/             # 공통 컴포넌트
+│   │   ├── Header.tsx             # 헤더
+│   │   ├── Footer.tsx             # 푸터
+│   │   ├── Filter.tsx             # 필터
+│   │   ├── MeetingCard.tsx        # 모임 카드
+│   │   ├── BookmarkButton.tsx     # 북마크 버튼
+│   │   ├── MobileSidebar.tsx      # 모바일 사이드바
+│   │   └── DefaultLayout.tsx      # 기본 레이아웃
+│   │
+│   ├── 📁 manage/                 # 모임 관리
+│   │   ├── page.tsx               # 모임 관리 리스트
+│   │   └── 📁 [id]/               # 참여자 관리
+│   │
+│   ├── 📁 map/                    # 지도 페이지
+│   │
+│   ├── 📁 meetings/               # 모임 리스트
+│   │   ├── page.tsx               # 모임 목록
+│   │   ├── 📁 add/                # 모임 등록
+│   │   └── 📁 [id]/               # 모임 상세
+│   │       ├── page.tsx           # 상세 페이지
+│   │       ├── 📁 apply/          # 모임 신청
+│   │       └── 📁 edit/           # 모임 수정
+│   │
+│   ├── 📁 mypage/                 # 마이페이지
+│   │   ├── page.tsx               # 프로필 페이지
+│   │   └── 📁 modify/[id]/        # 프로필 수정
+│   │
+│   ├── 📁 notifications/          # 알림 페이지
+│   │
+│   ├── 📁 faq/                    # FAQ
+│   ├── 📁 privacy/                # 개인정보처리방침
+│   ├── 📁 terms/                  # 이용약관
+│   │
+│   ├── layout.tsx                 # 루트 레이아웃
+│   ├── globals.css                # 전역 스타일
+│   ├── error.tsx                  # 에러 바운더리
+│   └── not-found.tsx              # 404 페이지
+│
+├── 📁 hooks/                      # 커스텀 훅
+│   ├── useChat.ts                 # 채팅 기능 훅
+│   ├── useFilter.ts               # 필터 상태 훅
+│   └── useNoti.ts                 # 알림 훅
+│
+├── 📁 lib/                        # API 함수
+│   ├── meetings.ts                # 모임 조회 API
+│   ├── bookmarks.ts               # 북마크 API
+│   ├── chat.ts                    # 채팅방 API
+│   ├── user.ts                    # 사용자 API
+│   ├── manage.ts                  # 관리 API
+│   ├── notification.ts            # 알림 API
+│   └── common.ts                  # 공통 함수
+│
+├── 📁 types/                      # TypeScript 타입 정의
+│   ├── api.ts                     # API 응답 타입
+│   ├── meetings.ts                # 모임 인터페이스
+│   ├── user.ts                    # 사용자 타입
+│   ├── chat.ts                    # 채팅 타입
+│   ├── notification.ts            # 알림 타입
+│   ├── bookmarks.ts               # 북마크 타입
+│   ├── manage.ts                  # 관리 타입
+│   └── apply.ts                   # 신청 타입
+│
+├── 📁 utils/                      # 유틸리티
+│   └── apiWithAuth.ts             # 인증된 API 호출 (자동 토큰 갱신)
+│
+├── 📁 zustand/                    # 상태 관리 스토어
+│   ├── userStore.ts               # 사용자/인증 상태
+│   ├── chatStore.ts               # 채팅/Socket.io 상태
+│   ├── bookmarkStore.ts           # 북마크 상태
+│   ├── meetingStore.ts            # 모임 상태
+│   └── notificationStore.ts       # 알림 상태
+│
+├── 📁 docs/                       # 문서/이미지
+├── 📁 public/                     # 정적 파일
+│
+├── .env                           # 환경 변수
+├── next.config.ts                 # Next.js 설정
+├── tsconfig.json                  # TypeScript 설정
+├── eslint.config.mjs              # ESLint 설정
+└── package.json                   # 의존성
+```
