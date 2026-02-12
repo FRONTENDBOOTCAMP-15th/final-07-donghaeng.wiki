@@ -1,4 +1,5 @@
 <div align="center">
+<h2>Daily Scrum</h2>
 <h3> 2026년 1월 </h3>
 
 | 일  |                     월                     |                     화                     |                     수                     |                     목                     |                     금                     | 토  |
